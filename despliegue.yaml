@@ -1,13 +1,13 @@
 # Publicación de Tommy Barber (blueprint).
-# - tommybarber: cada cambio que se une a main arma la versión optimizada (npm run build)
+# - tommybarber-quiindy: cada cambio que se une a main arma la versión optimizada (npm run build)
 #   y publica la carpeta publico/ como sitio estático.
-# - tommybarber-api: la API (servidor/) que guarda todo en la base de datos.
+# - tommybarber-quiindy-api: la API (servidor/) que guarda todo en la base de datos.
 #   Las claves (DATABASE_URL, DUENO_USUARIO, DUENO_CLAVE y, si se quiere, DATABASE_CA) se cargan en el panel de Render:
 #   no van en el repositorio.
 services:
   - type: web
     runtime: static
-    name: tommybarber
+    name: tommybarber-quiindy
     buildCommand: npm ci --include=dev && npm run build
     staticPublishPath: ./publico
     autoDeployTrigger: commit
@@ -50,7 +50,7 @@ services:
 
   - type: web
     runtime: node
-    name: tommybarber-api
+    name: tommybarber-quiindy-api
     region: oregon
     plan: free
     buildCommand: cd servidor && npm ci --omit=dev
@@ -65,7 +65,7 @@ services:
       - key: NODE_VERSION
         value: "22"
       - key: SITIO_URL
-        value: https://tommybarber-ks2o.onrender.com
+        value: https://tommybarber-quiindy.onrender.com
       - key: DATABASE_URL
         sync: false
       - key: DUENO_USUARIO
