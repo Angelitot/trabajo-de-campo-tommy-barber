@@ -27,7 +27,7 @@ Abriendo `index.html` desde la carpeta, la página funciona en **modo demostraci
 
 ## Cómo abrirlo
 
-**La página publicada:** https://tommybarber-ks2o.onrender.com. El panel está en https://tommybarber-ks2o.onrender.com/acceso-barberos (no hay botón en la página de los clientes). El dueño entra con su usuario y su contraseña, y desde **Barberos** les da acceso a los demás barberos.
+**La página publicada:** https://tommybarber-py.onrender.com. El panel está en https://tommybarber-py.onrender.com/acceso-barberos (no hay botón en la página de los clientes). El dueño entra con su usuario y su contraseña, y desde **Barberos** les da acceso a los demás barberos.
 
 **En modo demostración (sin internet):**
 
