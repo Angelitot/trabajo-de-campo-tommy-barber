@@ -2,7 +2,7 @@
 
 Trabajo de campo: sitio web con reserva de turnos y panel de administración para **Tommy Barber**, barbería de Quiindy, Paraguay (Constitución esquina).
 
-- **Sitio publicado:** https://tommy-barber-py.onrender.com
+- **Sitio publicado:** https://tommy-barber-py-h841.onrender.com
 - **Código:** este repositorio. Cómo abrirlo y probarlo está en el [README](../README.md).
 - **Período documentado:** del 20 de octubre al 23 de noviembre de 2026.
 - **Base de datos:** su diseño está en [BASE_DE_DATOS.md](BASE_DE_DATOS.md).
@@ -361,7 +361,7 @@ En el último paso, el nombre es el de quien viene a cortarse: un papá puede re
 
 ### Panel del dueño
 
-Se entra en **/acceso-barberos** (https://tommy-barber-py.onrender.com/acceso-barberos) con usuario y contraseña. La página de los clientes no tiene botón para entrar. El dueño ve todo el panel; cada barbero ve Atender, Hoy y Turnos, solo con lo suyo. Cualquiera puede cambiar su contraseña con **Cambiar mi contraseña**, abajo del menú.
+Se entra en **/acceso-barberos** (https://tommy-barber-py-h841.onrender.com/acceso-barberos) con usuario y contraseña. La página de los clientes no tiene botón para entrar. El dueño ve todo el panel; cada barbero ve Atender, Hoy y Turnos, solo con lo suyo. Cualquiera puede cambiar su contraseña con **Cambiar mi contraseña**, abajo del menú.
 
 ![Ingreso al panel con usuario y contraseña](capturas/35-panel-ingreso.webp)
 
