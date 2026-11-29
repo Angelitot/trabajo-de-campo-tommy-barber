@@ -65,7 +65,7 @@ services:
       - key: NODE_VERSION
         value: "22"
       - key: SITIO_URL
-        value: https://tommybarber.onrender.com
+        value: https://tommybarber-lxew.onrender.com
       - key: DATABASE_URL
         sync: false
       - key: DUENO_USUARIO
